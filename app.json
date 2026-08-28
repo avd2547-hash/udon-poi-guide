@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Udon POI Guide",
+    "slug": "udon-poi-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.student.udonpoiguide"
+    },
+    "ios": {
+      "bundleIdentifier": "com.student.udonpoiguide",
+      "supportsTablet": true
+    }
+  }
+}
